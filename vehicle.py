@@ -9,9 +9,7 @@ elif vehicle=="heavy":
     rate=100
 else:
     print("invalid vehicle type")
-
-    fee=rate*hours
-
-    print("Vhicle Type:",vehicle)
+    print("Vehicle Type:",vehicle)
     print("parking Duration:",hours)
     print("Total Parking Fee:",fee)
+    print ("Total Fee:",rate*hours)
